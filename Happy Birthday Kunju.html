@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head> 
+<title>Official Birthday Portal</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(to right,#ffe6f0,#fff5f9);
+text-align:center;
+padding:40px;
+}
+
+h1{
+color:#ff0066;
+}
+
+.section{
+background:white;
+padding:25px;
+margin:20px;
+border-radius:15px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+button{
+padding:12px 20px;
+background:#ff0066;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#e6005c;
+}
+
+#loveBar{
+width:0%;
+height:25px;
+background:#ff0066;
+border-radius:10px;
+}
+
+.barContainer{
+width:100%;
+background:#eee;
+border-radius:10px;
+}
+
+</style>
+
+<script>
+
+function showLove(){
+let bar=document.getElementById("loveBar");
+let width=0;
+
+let interval=setInterval(function(){
+
+if(width>=1000){
+clearInterval(interval);
+}else{
+width+=10;
+bar.style.width=width+"%";
+}
+
+},50);
+}
+
+function surprise(){
+alert("🎁 Surprise! Your real gift is waiting under your staircase!");
+}
+
+function quiz(){
+let answer=prompt("Quiz: What does she love more? \n1) Coffee ☕ \n2) Travelling 🌍 \n3) Her Aju 😎");
+
+if(answer==3){
+alert("Correct! Smart answer 😂❤️");
+}else{
+alert("Wrong answer! The correct answer is ALWAYS - Her Aju😎");
+}
+}
+
+</script>
+
+</head>
+
+<body onload="showLove()">
+
+<h1>🎉 Welcome to the Official Kunju Birthday Website 🎉</h1>
+<h2>Dedicated to the Most Amazing Jandhu in My Life ❤️</h2>
+
+<div class="photo-section">
+
+    <img src="Birthday photo.jpeg" class="birthday-photo">
+
+    <h2 class="funny-text">
+        ഒരുപാട് ഇഷ്ട്ടമാണ് പക്ഷെ ചില നേരത്തെ സ്വഭാവം കണ്ടാൽ എടുത്ത് കിണറ്റിൽ ഇടാൻ തോന്നും… 😁❤️
+    </h2>
+
+</div>
+
+
+<div class="section">
+<h2>System Loading...</h2>
+<p>Initializing Wife Operating System v30.0</p>
+<p>Loading Beauty Module... 100%</p>
+<p>Loading Coffee Dependency... 200%</p>
+<p>Loading BGM 'അയ്യോ.. വയറു വീർത്തു' ... 500%</p>
+<p>Loading background Noise 'Literally' 'Actually' ... 1000%</p>
+<p>Loading keeke pekke Skills... ERROR: Too Powerful 💃</p>
+</div>
+
+<div class="section">
+<h2>👩 Wife Profile</h2>
+<p><b>Name:</b> The Love of My Life</p>
+<p><b>Age:</b> Top Secret 🤫</p>
+<p><b>Hobbies:</b> Coffee ☕, Dancing 💃, Travelling 🌍</p>
+<p><b>Special Skill:</b> Winning arguments even when I am right</p>
+</div>
+
+<div class="section">
+<h2>❤️ Love Meter</h2>
+<p>Calculating how much I love you...</p>
+
+<div class="barContainer">
+<div id="loveBar"></div>
+</div>
+
+<p>Result: Love exceeds measurable limits 💖</p>
+</div>
+
+<div class="section">
+<h2>☕ Coffee Energy Levels</h2>
+<p>0 cups → Sleeping Jandhu😴</p>
+<p>1 cup → Friendly Jandhu</p>
+<p>2 cup → Dancing Jandhu💃</p>
+<p>3 cup → Non-stop talking Jandhu</p>
+<p>4 cup → Jandhu on full swing 🏃</p>
+</div>
+
+<div class="section">
+<h2>🌍 Adventure Achievements</h2>
+<p>✔ Completed International travel survival mission</p>
+<p>✔ Forced husband to take photos</p>
+</div>
+
+<div class="section">
+<h2>⭐ Husband Review</h2>
+<p>Beauty Rating ⭐⭐⭐⭐⭐</p>
+<p>Dancing ⭐⭐⭐⭐⭐</p>
+<p>Love ⭐⭐⭐⭐⭐</p>
+<p>Shopping Power ⭐⭐⭐⭐⭐⭐⭐</p>
+</div>
+
+<div class="section">
+<h2>🎮 Birthday Quiz</h2>
+<button onclick="quiz()">Start Quiz</button>
+</div>
+
+<div class="section">
+<h2>🎁 Secret Surprise</h2>
+<button onclick="surprise()">Click for Birthday Surprise</button>
+</div>
+
+<div class="section">
+<h2>❤️ Final Message</h2>
+<p>
+Happy Birthday to the woman who makes my life brighter,
+my Blood Pressure meter higher,
+and my heart happier.
+</p>
+
+<p>
+Thank you for being my travel partner,
+my favorite person,
+and the best thing that ever happened to me😁.
+</p>
+
+<h3>Once again, Happy Birthday my Jandhuoooo❤️ Stay cute, stay fluffy and keep loving me forever ❤️</h3>
+</div>
+
+</body>
+</html>
